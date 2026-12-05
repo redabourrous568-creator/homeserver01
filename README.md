@@ -16,5 +16,5 @@ I started by looking for the right operating system: one that uses the least amo
 
 ## Services
 
-* [Navidrome](https://www.navidrome.org/) — Self-hosted music streaming
+* [Navidrome](https://github.com/navidrome/navidrome) — Self-hosted music streaming
 * [Immich](https://github.com/immich-app/immich) - Self-hosted photo and video backup
