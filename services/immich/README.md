@@ -4,9 +4,9 @@ Self-hosted photo and video backup running in Docker on port `2283` with storage
 
 ## Setup Log
 
-After setting up Navidrome, I added Immich on `homeserver01` to back up photos and videos locally without relying on paid cloud storage.
+I added Immich on `homeserver01` to back up photos and videos locally without relying on paid cloud storage.
 
-I created `~/immich-app` for the compose stack and `/mnt/ssd/immich-library` on the 500 GB SSD for stored media. Because `homeserver01` has 4 GB of RAM, I kept `immich-machine-learning` disabled and limited background job concurrency to `1` so indexing and uploads stay stable without starving the system. After verifying the configuration and starting the stack with Docker Compose, I opened `http://<server-ip>:2283` with Tailscale to complete initial setup and connect my devices.
+I created `~/immich-app` for the compose stack and `/mnt/ssd/immich-library` on the 500 GB SSD for stored media. Because `homeserver01` has 4 GB of RAM, I kept `immich-machine-learning` disabled and limited background job concurrency to `1` so indexing and uploads stayed stable without stuttering the system. After verifying that everything was running I started the stack with Docker Compose, I opened `http://<tailscale-ip>:2283` with to complete initial setup and connect my devices.
 
 ## Commands (In Order)
 
@@ -24,7 +24,7 @@ wget -O .env https://github.com/immich-app/immich/releases/latest/download/examp
 # 4. Edit .env to set UPLOAD_LOCATION=/mnt/ssd/immich-library, DB_PASSWORD, and TZ
 nano .env
 
-# 5. Edit docker-compose.yml to disable immich-machine-learning for 4 GB RAM
+# 5. Edit docker-compose.yml to disable immich-machine-learning for 4 GB RAM (adding `#` before the immich-machine-learning)
 nano docker-compose.yml
 
 # 6. Validate the resolved Compose configuration
