@@ -1,1 +1,19 @@
+# Secrets and local environment overrides
+.env
+*.env.local
+*.pem
+*.key
 
+# Local media, database, and cache artifacts if mirrored locally
+data/
+db/
+thumbs/
+cache/
+*.sqlite
+*.sqlite-journal
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+*~
+*.swp
