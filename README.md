@@ -10,11 +10,11 @@ To kick off the project, I'm using an old laptop as a testbed. With 4 GB of RAM,
 
 Before scaling up the hardware, I'm considering buying a 3D printer. It would open up new possibilities and allow me to learn through rapid prototyping—especially for printing custom front plates, brackets, and modular 10-inch server rack parts as this laptop setup eventually evolves into a proper mini rack.
 
-## Operating System & Day 1
+## Operating System
 
 I started by looking for the right operating system: one that uses the least amount of RAM while staying future-proof, with a large community I can rely on for help. The right OS for my use case was headless Debian 13 (Trixie), which I flashed onto the laptop using Rufus. Because it runs completely in the terminal with no desktop environment, it sits around 150–300 MB of RAM at idle, leaving almost all of the 4 GB free for containers. On the first day, I started over Wi-Fi without extra adapters or external drive bays, and that didn't stop me from getting the system online.
 
 ## Services
 
 * [Navidrome](https://www.navidrome.org/) — Self-hosted music streaming
-* [Immich](services/immich/) — Self-hosted photo and video backup
+* [Immich](https://github.com/immich-app/immich) - Self-hosted photo and video backup
